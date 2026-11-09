@@ -23,6 +23,15 @@
 22. https://github.com/MoonWalker440/TeleBotList
 23. https://github.com/zolagonano/awesome-zeronet#read
 24. https://github.com/hagezi/dns-blocklists
+25. https://remade.wiki/
+26. https://clonesof.com/
+
+
+
+
+
+
+
 # Search Engine
 1. https://searx.space/
 2. https://metager.org/
